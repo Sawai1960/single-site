@@ -55,3 +55,6 @@ next-env.d.ts
 
 # Reference sequences cached by the validation scripts
 /validation/.cache/
+
+# Reference materials such as papers and sample reports (local only)
+/references/

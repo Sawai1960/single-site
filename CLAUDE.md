@@ -11,6 +11,7 @@
 - 作業フォルダーは `D:\claude-dev\single-site`（2026-11-08 に OneDrive の外へ移した）。
 - 元の OneDrive のフォルダー（`…\OneDrive\ドキュメント\AI\AI_Cursor\シングルサイト換算ツール\hgvs-genomic-converter-1`）は確認用に残しているだけで、編集・コミットしない。消すかどうかはユーザーと相談して決める。
 - UMIN の通知書は `UMIN\`、かずさの依頼書・案内は `docs\kazusa\` にある（どちらもコミットしない）。
+- 論文や報告書の見本など、かずさ以外の参考資料は `references\` に入れる（コミットしない）。
 
 ## コマンド（Windows / PowerShell では `npm` ではなく `npm.cmd`）
 
