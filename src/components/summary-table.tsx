@@ -57,9 +57,9 @@ export function SummaryTable({
     <div className="overflow-x-auto rounded-lg border">
       <table className="w-full text-sm">
         <thead className="bg-muted/50 text-left text-xs text-muted-foreground">
-          <tr>
+          <tr className="sm:whitespace-nowrap">
             <th className="w-8 px-3 py-2 font-medium">#</th>
-            <th className="px-3 py-2 font-medium">入力</th>
+            <th className={cn("px-3 py-2 font-medium", mode === "cancer60" && "sm:w-2/5")}>入力</th>
             <th className="px-3 py-2 font-medium">遺伝子</th>
             <th className="px-3 py-2 font-medium">{mode === "sanger" ? "依頼書に書く内容（1行）" : "hg38 の位置（9 桁）"}</th>
             <th className="px-3 py-2 font-medium">変換</th>
@@ -82,7 +82,9 @@ export function SummaryTable({
             return (
               <tr key={i} className="border-t align-top">
                 <td className="px-3 py-2 text-muted-foreground">{i + 1}</td>
-                <td className="px-3 py-2 font-mono text-xs break-all">{r.input}</td>
+                <td className="px-3 py-2 font-mono max-sm:text-xs sm:leading-6">
+                  <div className="wrap-anywhere max-sm:min-w-28 sm:w-max sm:max-w-[min(26rem,40vw)]">{r.input}</div>
+                </td>
                 <td className="px-3 py-2 font-semibold">{entry?.gene ?? top?.gene ?? "—"}</td>
                 <td className="px-3 py-2">
                   <div className={cn("font-mono", mode === "sanger" ? "text-xs break-all" : "text-base font-semibold")}>
